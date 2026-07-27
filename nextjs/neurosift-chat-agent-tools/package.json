@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@types/pako": "^2.0.3",
-    "next": "14.1.0",
+    "next": "15.5.21",
     "numcodecs": "^0.3.2",
     "pako": "^2.1.0",
     "react": "^18",
